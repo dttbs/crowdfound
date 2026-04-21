@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "title": "Acer EX215-52-38SC ",
+      "model": "Buy",
+      "price": "1488",
+      "description": "Профессиональный ноутбук для разработчиков и дизайнеров. Чип M3 Pro, 16 ГБ RAM, SSD 512 ГБ, Mini-LED экран.",
+      "image": "https://imperia.kg/image/cache/webp/catalog/kompyutery-i-noutbuki/noutbuki/acer/Acer%20%20Aspire%20GO/Acer%20%20Aspire%20GO-1000x1000.webp"
+    },
+    {
+      "id": "3",
+      "title": "Acer Aspire ",
+      "model": "Buy",
+      "price": 1899,
+      "description": "Игровой ноутбук с Intel i9-13980HX, RTX 4070, 16 ГБ DDR5 и экраном 165 Гц. Идеален для киберспорта.",
+      "image": "https://imperia.kg/image/cache/webp/catalog/kompyutery-i-noutbuki/noutbuki/acer/Acer%20Gadget%20ET10/Acer%20Gadget%20ET10-1000x1000.webp"
+    }
+  ]
+}
